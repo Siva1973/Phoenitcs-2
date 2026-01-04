@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Complete English Phonics – Indian English</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    margin: 20px;
+}
+h1, h2 {
+    color: #1a237e;
+}
+.section {
+    background: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+.card {
+    display: inline-block;
+    width: 180px;
+    background: #e8eaf6;
+    margin: 8px;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+}
+.word {
+    font-size: 26px;
+    font-weight: bold;
+}
+.example {
+    font-size: 14px;
+    color: #333;
+}
+button {
+    margin-top: 6px;
+    padding: 5px 10px;
+    font-size: 14px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Complete English Phonics (Indian English)</h1>
+<p>For LKG to Advanced Learners – Click 🔊 to hear pronunciation</p>
+
+<!-- ================= Alphabet Sounds ================= -->
+<div class="section">
+<h2>1. Alphabet Sounds (A–Z)</h2>
+
+<script>
+const alphabets = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
+alphabets.forEach(l => {
+document.write(`
+<div class="card">
+  <div class="word">${l} ${l.toLowerCase()}</div>
+  <div class="example">${l} for Apple</div>
+  <button onclick="speak('${l}')">🔊 Play</button>
+</div>`);
+});
+</script>
+</div>
+
+<!-- ================= Short Vowels ================= -->
+<div class="section">
+<h2>2. Short Vowel Sounds</h2>
+
+<div class="card"><div class="word">a</div><div class="example">cat</div><button onclick="speak('cat')">🔊</button></div>
+<div class="card"><div class="word">e</div><div class="example">pen</div><button onclick="speak('pen')">🔊</button></div>
+<div class="card"><div class="word">i</div><div class="example">sit</div><button onclick="speak('sit')">🔊</button></div>
+<div class="card"><div class="word">o</div><div class="example">hot</div><button onclick="speak('hot')">🔊</button></div>
+<div class="card"><div class="word">u</div><div class="example">cup</div><button onclick="speak('cup')">🔊</button></div>
+</div>
+
+<!-- ================= Long Vowels ================= -->
+<div class="section">
+<h2>3. Long Vowel Sounds</h2>
+
+<div class="card"><div class="word">a</div><div class="example">cake</div><button onclick="speak('cake')">🔊</button></div>
+<div class="card"><div class="word">e</div><div class="example">me</div><button onclick="speak('me')">🔊</button></div>
+<div class="card"><div class="word">i</div><div class="example">time</div><button onclick="speak('time')">🔊</button></div>
+<div class="card"><div class="word">o</div><div class="example">home</div><button onclick="speak('home')">🔊</button></div>
+<div class="card"><div class="word">u</div><div class="example">use</div><button onclick="speak('use')">🔊</button></div>
+</div>
+
+<!-- ================= Vowel Combinations ================= -->
+<div class="section">
+<h2>4. Vowel Combinations</h2>
+
+<div class="card"><div class="word">ai</div><div class="example">rain</div><button onclick="speak('rain')">🔊</button></div>
+<div class="card"><div class="word">ee</div><div class="example">see</div><button onclick="speak('see')">🔊</button></div>
+<div class="card"><div class="word">oa</div><div class="example">boat</div><button onclick="speak('boat')">🔊</button></div>
+<div class="card"><div class="word">oo</div><div class="example">moon</div><button onclick="speak('moon')">🔊</button></div>
+<div class="card"><div class="word">ou</div><div class="example">house</div><button onclick="speak('house')">🔊</button></div>
+</div>
+
+<!-- ================= Consonant Blends ================= -->
+<div class="section">
+<h2>5. Consonant Blends</h2>
+
+<div class="card"><div class="word">bl</div><div class="example">blue</div><button onclick="speak('blue')">🔊</button></div>
+<div class="card"><div class="word">tr</div><div class="example">tree</div><button onclick="speak('tree')">🔊</button></div>
+<div class="card"><div class="word">st</div><div class="example">star</div><button onclick="speak('star')">🔊</button></div>
+<div class="card"><div class="word">cr</div><div class="example">crow</div><button onclick="speak('crow')">🔊</button></div>
+<div class="card"><div class="word">pl</div><div class="example">play</div><button onclick="speak('play')">🔊</button></div>
+</div>
+
+<!-- ================= Digraphs ================= -->
+<div class="section">
+<h2>6. Digraph Sounds</h2>
+
+<div class="card"><div class="word">sh</div><div class="example">ship</div><button onclick="speak('ship')">🔊</button></div>
+<div class="card"><div class="word">ch</div><div class="example">chair</div><button onclick="speak('chair')">🔊</button></div>
+<div class="card"><div class="word">th</div><div class="example">think</div><button onclick="speak('think')">🔊</button></div>
+<div class="card"><div class="word">ph</div><div class="example">phone</div><button onclick="speak('phone')">🔊</button></div>
+<div class="card"><div class="word">ng</div><div class="example">ring</div><button onclick="speak('ring')">🔊</button></div>
+</div>
+
+<!-- ================= Advanced Phonics ================= -->
+<div class="section">
+<h2>7. Advanced Phonics</h2>
+
+<div class="card"><div class="word">tion</div><div class="example">nation</div><button onclick="speak('nation')">🔊</button></div>
+<div class="card"><div class="word">sion</div><div class="example">vision</div><button onclick="speak('vision')">🔊</button></div>
+<div class="card"><div class="word">tch</div><div class="example">catch</div><button onclick="speak('catch')">🔊</button></div>
+<div class="card"><div class="word">dge</div><div class="example">bridge</div><button onclick="speak('bridge')">🔊</button></div>
+<div class="card"><div class="word">kn</div><div class="example">know</div><button onclick="speak('know')">🔊</button></div>
+</div>
+
+<!-- ================= Speech Engine ================= -->
+<script>
+function speak(text) {
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = "en-IN"; // Indian English
+    utterance.rate = 0.85;
+    utterance.pitch = 1;
+    speechSynthesis.speak(utterance);
+}
+</script>
+
+</body>
+</html>
